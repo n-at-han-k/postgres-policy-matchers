@@ -1,5 +1,7 @@
 # postgres-policy-matchers
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/n-at-han-k/postgres-policy-matchers)
+
 A Ruby DSL for generating Postgres Row-Level Security (RLS) policies using RSpec-like matcher syntax. Produces ready-to-execute `CREATE POLICY` and `DROP POLICY` SQL statements, with first-class support for PostgREST JWT claims.
 
 ## Usage
